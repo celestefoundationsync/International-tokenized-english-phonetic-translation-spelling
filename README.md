@@ -1,2 +1,2 @@
-# International-tokenized-english-phonetic-translation-spelling
+# International-Tokenized-English-Phonetic-Translation-Spelling
 international tokenized english phonetic translation spelling ITEPTS is an attempt to reduce Subtle Ambiguity Erasing Meaning In Language fir english. It does this primarily by expanding out the alphabet to have a single letter per sound including the silent sounds. this expands the alphabet out to 37 or 42 letters. There are additional layers.
